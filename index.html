@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAQ Repas de fête 2026 — DYRH Distribution</title>
+<meta name="description" content="Vos questions sur la grille Repas de fête 2026 de DYRH Distribution : commande, retrait, conservation, cuisson, quantités.">
+<style>
+  :root{--bleu:#16408F;--magenta:#A31D6B;--encre:#1E2A44;--gris:#4A5062;--trait:#E3E0EE;--creme:#FFF6DD;--lavande:#F4EEFF}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--encre);background:#FAF9FC;font-size:16px;line-height:1.5}
+  a{color:var(--magenta)}
+  header{background:#fff;text-align:center;padding:16px 16px 0}
+  header img{width:180px;height:auto}
+  .bandeau{background:var(--magenta);color:#fff;text-align:center;padding:12px 16px;margin:10px -16px 0}
+  .bandeau h1{margin:0;font-size:1.3rem;font-weight:600}
+  .bandeau p{margin:4px 0 0;font-size:.92rem;opacity:.95}
+  main{max-width:760px;margin:0 auto;padding:16px 14px 120px}
+  .recherche{position:sticky;top:0;z-index:5;background:#FAF9FC;padding:10px 0 8px}
+  .recherche label{display:block;font-weight:600;color:var(--bleu);font-size:.95rem;margin-bottom:6px}
+  .recherche input{width:100%;font:inherit;padding:12px 14px;border:2px solid var(--bleu);border-radius:10px;background:#fff}
+  .recherche input:focus{outline:3px solid #F2C14E;outline-offset:1px}
+  .rayons{display:flex;gap:8px;overflow-x:auto;padding:10px 0 4px;scrollbar-width:none}
+  .rayons::-webkit-scrollbar{display:none}
+  .rayons button{flex:0 0 auto;font:inherit;font-size:.9rem;font-weight:600;min-height:44px;padding:8px 14px;border-radius:999px;border:1.5px solid var(--bleu);background:#fff;color:var(--bleu);cursor:pointer}
+  .rayons button[aria-pressed="true"]{background:var(--bleu);color:#fff}
+  h2.rayon{margin:22px 0 10px;background:var(--bleu);color:#fff;font-size:1.05rem;font-weight:600;padding:8px 14px;border-radius:6px}
+  details.produit{background:#fff;border:1px solid var(--trait);border-radius:12px;margin-bottom:10px;overflow:hidden}
+  details.produit summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:12px 14px;min-height:56px}
+  details.produit summary::-webkit-details-marker{display:none}
+  summary .vignette{width:56px;height:56px;border-radius:8px;object-fit:cover;flex-shrink:0;background:var(--lavande)}
+  summary .titre{flex:1;font-weight:700;color:var(--magenta);font-size:1.02rem}
+  summary .titre small{display:block;font-weight:400;color:var(--gris);font-size:.85rem}
+  summary .chevron{width:22px;height:22px;flex-shrink:0;transition:transform .2s;color:var(--bleu)}
+  details[open] summary .chevron{transform:rotate(180deg)}
+  .contenu{padding:0 14px 14px}
+  .contenu .photo{width:100%;max-height:260px;object-fit:cover;border-radius:8px;margin-bottom:10px;display:block}
+  .qa{padding:10px 0;border-top:1px solid var(--trait)}
+  .qa:first-of-type{border-top:0}
+  .qa h3{margin:0 0 4px;font-size:.98rem;color:var(--bleu)}
+  .qa p,.qa ol,.qa ul{margin:0;font-size:.95rem}
+  .qa ol,.qa ul{padding-left:20px}
+  .qa li{margin:3px 0}
+  .tableau{width:100%;border-collapse:collapse;font-size:.93rem}
+  .tableau td{padding:6px 0;border-bottom:1px solid var(--trait)}
+  .tableau td:last-child{text-align:right;font-weight:700;color:var(--magenta);white-space:nowrap;padding-left:10px}
+  .badge{display:inline-block;background:var(--magenta);color:#fff;font-weight:700;letter-spacing:1px;text-transform:uppercase;font-size:.85rem;padding:3px 10px;border-radius:4px;margin-top:6px}
+  .vide{text-align:center;color:var(--gris);padding:30px 10px}
+  .note{font-size:.85rem;color:var(--gris);text-align:center;margin-top:20px}
+  .barre{position:fixed;left:0;right:0;bottom:0;z-index:10;background:#fff;border-top:1px solid var(--trait);padding:10px 12px calc(10px + env(safe-area-inset-bottom));display:flex;gap:10px;justify-content:center}
+  .barre a{flex:1;max-width:300px;display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border-radius:10px;font-weight:700;text-decoration:none;font-size:.98rem}
+  .barre .commander{background:var(--magenta);color:#fff}
+  .barre .whatsapp{background:#fff;color:var(--bleu);border:2px solid var(--bleu)}
+  .barre svg{width:20px;height:20px}
+  footer{text-align:center;font-size:.8rem;color:var(--gris);padding:0 14px 20px}
+</style>
+</head>
+<body>
+<header>
+  <img src="img/logo.jpg" alt="DYRH Distribution — Dénicheur de saveur" width="500" height="263">
+  <div class="bandeau">
+    <h1>Repas de fête 2026 · Vos questions</h1>
+    <p>Commandes avant le <b>mardi 15 décembre</b> · Retrait à Pontault-Combault</p>
+  </div>
+</header>
+
+<main>
+  <div class="recherche">
+    <label for="q">Cherchez un produit ou une question</label>
+    <input id="q" type="search" placeholder="Ex. : chapon, saumon, huîtres, paiement…" autocomplete="off">
+    <div class="rayons" id="rayons" role="group" aria-label="Filtrer par rayon"></div>
+  </div>
+  <div id="liste" aria-live="polite"></div>
+  <p class="note">Les temps de cuisson sont donnés à titre indicatif : chaque four est différent, et l’étiquette du produit prime.</p>
+</main>
+
+<footer>DYRH Distribution Pontault-Combault — SIRET 792 249 104 00011 — RCS Melun<br>L’abus d’alcool est dangereux pour la santé. À consommer avec modération.</footer>
+
+<nav class="barre" aria-label="Actions">
+  <a class="commander" href="https://commandefetesdyrh.netlify.app/" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg>Commander</a>
+  <a class="whatsapp" href="https://wa.me/33682404553" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20l1.3-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg>Une question ?</a>
+</nav>
+
+<script>
+const RAYONS = [
+  ["pratique", "Commande et retrait"],
+  ["entrees", "Figues, saumons, huîtres"],
+  ["canard", "Foie gras et canard"],
+  ["volailles", "Volailles et viandes"],
+  ["surgeles", "Surgelés et fromages"],
+  ["vins", "Vins"]
+];
+
+// Chaque fiche : rayon, nom, sous-titre, photo (facultative), questions [question, réponse HTML]
+const FICHES = [
+  { r:"pratique", nom:"Commander", sous:"Date limite, paiement", qa:[
+    ["Jusqu’à quand puis-je commander ?", "<p>Jusqu’au <b>mardi 15 décembre</b>, uniquement en ligne sur <a href='https://commandefetesdyrh.netlify.app/' target='_blank' rel='noopener'>commandefetesdyrh.netlify.app</a>. WhatsApp sert aux questions, pas aux commandes.</p>"],
+    ["Comment se règle la commande ?", "<p>En <b>espèces</b> ou par <b>carte bancaire</b> uniquement.</p><span class='badge'>Pas de chèque</span>"],
+    ["Comment est calculé le prix ?", "<p>Selon les produits, le prix est à l’unité ou au kilo. Quand il est affiché au kilo, vous payez le poids réel de votre pièce. Exemple : un rôti de chapon foie gras-figue de 1,5 kg à 29,50 €/kg revient à 44,25 €.</p>"]
+  ]},
+  { r:"pratique", nom:"Retrait de la commande", sous:"Dates, horaires, Nouvel An", qa:[
+    ["Où et quand récupérer ma commande ?", "<p>À Pontault-Combault, le <b>samedi 19 décembre de 10h à 14h</b> ou le <b>mercredi 23 décembre de 10h à 13h</b>.</p>"],
+    ["Et pour le réveillon du 31 ?", "<p>Il n’y a pas de retrait entre Noël et le Jour de l’an : commandez Noël et Nouvel An en une fois. Les surgelés attendent au congélateur ; pour le frais, fiez-vous à la date limite sur l’étiquette.</p>"],
+    ["Quelqu’un peut-il venir à ma place ?", "<p>Oui, à condition de donner le nom sous lequel la commande a été enregistrée.</p>"],
+    ["Que dois-je prévoir pour le retrait ?", "<p>Un sac isotherme ou une glacière, surtout si vous avez des surgelés. Rangez tout au réfrigérateur ou au congélateur dès votre retour.</p>"]
+  ]},
+  { r:"pratique", nom:"Conservation", sous:"Frais, congélation, surgelés", qa:[
+    ["Combien de temps se gardent les produits frais ?", "<p>La date limite (DLC) est sur chaque étiquette. Gardez les produits sous vide fermés, au réfrigérateur (0 à 4 °C), jusqu’au jour J.</p>"],
+    ["Puis-je congeler pour le Nouvel An ?", "<p><b>Saumon fumé</b>, viandes et volailles crues : oui, dans leur emballage fermé, bien avant la DLC. Décongelez ensuite une nuit au réfrigérateur. <b>Foie gras mi-cuit</b> : déconseillé, il perd sa texture.</p>"],
+    ["Et les surgelés ?", "<p>Ils se gardent au congélateur (−18 °C) jusqu’à la date indiquée. Une fois décongelé, un produit ne se recongèle pas.</p>"]
+  ]},
+
+  { r:"entrees", nom:"Figues farcies au foie gras", sous:"Sachet de 3, 145 g minimum", img:"figues", qa:[
+    ["Comment les servir ?", "<p>Froides, telles quelles : sortez-les du réfrigérateur 15 minutes avant, sans les réchauffer. Coupez-les avec un couteau passé sous l’eau chaude pour une coupe nette.</p>"],
+    ["Apéritif ou entrée ? Combien par personne ?", "<p>Les deux. <b>En entrée</b> : 1 figue par personne (un sachet = 3 personnes), avec une salade de mâche ou un toast de pain d’épices. <b>À l’apéritif</b> : coupez chaque figue en 4, un sachet donne 12 bouchées.</p>"]
+  ]},
+  { r:"entrees", nom:"Cœur de saumon", sous:"Fumé ou gravelax · 300 g", img:"coeur-saumon", qa:[
+    ["Qu’est-ce que le cœur de saumon ?", "<p>La partie la plus épaisse et la plus fondante du filet, en pièce de 300 g. Comptez 4 personnes en entrée, 6 à 8 à l’apéritif.</p>"],
+    ["Qu’est-ce que le gravelax ?", "<p>Un saumon mariné au sel, au sucre et à l’aneth, à la scandinave, plutôt que fumé. Il se sert comme le saumon fumé.</p>"],
+    ["Une fois ouvert, comment le conserver ?", "<p>Au réfrigérateur, bien emballé dans du film alimentaire, ou au congélateur.</p>"]
+  ]},
+  { r:"entrees", nom:"Saumon fumé tranché main", sous:"Écossais, à la ficelle · 500 g ou 1 kg", img:"saumon-tranche", fond:"contain", qa:[
+    ["Combien de tranches dans un paquet ?", "<p>Paquet de 500 g : <b>8 à 10 tranches</b>. Paquet de 1 kg : <b>18 à 20 tranches</b>. En entrée, comptez environ une tranche par personne.</p>"],
+    ["Une fois ouvert, comment le conserver ?", "<p>Au réfrigérateur, bien emballé dans du film alimentaire, ou au congélateur.</p>"]
+  ]},
+  { r:"entrees", nom:"Coffret luxe 3 saumons", sous:"Nature, citron, gravelax · 3 × 150 g", img:"coffret-saumons", qa:[
+    ["Que contient le coffret ?", "<p>Trois pièces de 150 g (nature, citron, gravelax), soit 450 g : de quoi servir 6 personnes en entrée. À déguster ou à offrir !</p>"],
+    ["Pour un cadeau d’entreprise ?", "<p>Au-delà de 5 coffrets, contactez-nous avant le 15 décembre.</p>"]
+  ]},
+  { r:"entrees", nom:"Huîtres de Cancale n°3", sous:"Par 4 douzaines", img:"huitres", qa:[
+    ["Combien y en a-t-il, et pour combien de personnes ?", "<p>48 huîtres de taille moyenne (n°3). Comptez 6 à 12 huîtres par personne : de 4 à 8 convives.</p>"],
+    ["Comment les conserver ?", "<p>Fermées dans leur bourriche, au frais (entre 5 et 15 °C, bas du réfrigérateur ou cellier), creux vers le bas. Jamais dans l’eau ni au congélateur. L’étiquette indique la date de sortie de l’eau : elles se consomment jusqu’à environ 15 jours après.</p>"]
+  ]},
+
+  { r:"canard", nom:"Foie gras mi-cuit", sous:"Terrine 500 g · verrine 180 g", img:"foie-gras", qa:[
+    ["Est-il prêt à manger ? Pour combien de personnes ?", "<p>Oui, il est déjà cuit et se mange froid. En entrée, comptez 50 à 60 g par personne : la terrine de 500 g sert 8 à 10 personnes, la verrine de 180 g sert 3 personnes.</p>"],
+    ["Comment le trancher et le servir ?", "<p>Sortez-le 10 à 15 minutes avant de servir, pas plus. Tranchez au couteau fin trempé dans l’eau chaude et essuyé, en tranches d’environ 1 cm. Avec du pain de campagne grillé ou du pain d’épices, un confit de figues ou d’oignons, une pincée de fleur de sel.</p>"],
+    ["Quel vin avec le foie gras ?", "<p>Un blanc moelleux : le Sauternes 2020 du Château Pierre Saint-Maxime ou le blanc doux du Domaine Laubarel (Gaillac). Pour un blanc sec, le Montagny 1er cru « La Pierre ».</p>"]
+  ]},
+  { r:"canard", nom:"Lobe de foie gras éveiné, cru", sous:"500 à 700 g", qa:[
+    ["Que veut dire « éveiné » ?", "<p>Les veines ont déjà été retirées : le lobe est prêt à être assaisonné et cuisiné. C’est un foie cru, à cuisiner vous-même. Au poids : un lobe de 600 g à 50 €/kg revient à 30 €.</p>"],
+    ["Poêlé, comment faire ?", "<p>Coupez des escalopes de 1,5 cm, bien froides. Poêle très chaude, sans matière grasse : environ 1 minute par face. Salez, poivrez et servez aussitôt.</p>"],
+    ["Et en terrine maison ?", "<p>Assaisonnez avec environ 12 g de sel et 2 g de poivre par kilo, tassez dans une terrine, puis cuisez au bain-marie dans un four à 100 °C jusqu’à 55 °C à cœur (thermomètre conseillé, environ 40 minutes pour 600 g). Laissez reposer 48 heures au réfrigérateur avant de déguster.</p>"]
+  ]},
+  { r:"canard", nom:"Magrets, gésiers, rillettes", sous:"Magret fumé, magret frais, gésiers confits", img:"magret-fume", qa:[
+    ["Le magret fumé tranché se cuit-il ?", "<p>Non, il se mange tel quel, à l’apéritif ou sur une salade. Retirez le gras ou non, selon vos goûts. Un sachet de 90 g garnit une salade pour 2 à 3 personnes.</p>"],
+    ["Comment cuire le magret frais ?", "<p>Comptez un magret pour 2 personnes. Quadrillez la peau, posez-le côté peau dans une poêle froide sans matière grasse, 8 à 10 minutes à feu moyen en retirant la graisse. Retournez 3 à 4 minutes côté chair, puis laissez reposer 5 minutes sous une feuille d’aluminium : il sera rosé.</p>"],
+    ["Et les gésiers confits, les rillettes ?", "<p>Les gésiers se réchauffent 5 minutes à la poêle, parfaits sur une salade landaise. Les rillettes se servent à température ambiante, sorties 30 minutes avant.</p>"]
+  ]},
+
+  { r:"volailles", nom:"Rôtis de chapon farcis", sous:"Marrons · foie gras-figue · foie gras-cèpe", qa:[
+    ["Comment les cuire ?", "<ol><li>Sortez le rôti du réfrigérateur 30 minutes avant. Préchauffez le four à <b>180 °C</b>.</li><li>Posez-le dans un plat avec un filet d’huile ou une noix de beurre et un demi-verre d’eau ou de bouillon. Gardez la ficelle ou le filet.</li><li>Comptez <b>1h15 à 1h30 pour 1,5 kg</b>. Arrosez toutes les 20 minutes ; couvrez d’aluminium s’il dore trop vite.</li><li>Il est cuit à <b>75 °C à cœur</b>, ou quand le jus qui sort en piquant est clair.</li><li>Laissez reposer 10 minutes sous une feuille d’aluminium, retirez la ficelle, puis tranchez.</li></ol>"],
+    ["Pour combien de personnes ?", "<p>Un rôti de 1,5 kg sert 6 à 8 personnes.</p>"],
+    ["Puis-je le préparer la veille ?", "<p>Oui : cuit la veille, il se tranche froid et se réchauffe couvert, 20 minutes à 150 °C avec son jus. Si l’étiquette donne un autre temps de cuisson, suivez l’étiquette.</p>"]
+  ]},
+  { r:"volailles", nom:"Rôti de pintade, paupiettes de chapon", sous:"Pintade forestière 1 kg · paupiettes pomme-calva", qa:[
+    ["Comment les cuire ?", "<p>Rôti de pintade de 1 kg : même méthode que le rôti de chapon, environ 1 heure, pour 4 à 5 personnes. Paupiettes : 1 par personne (le lot de 8). Dorez-les 5 minutes en cocotte, mouillez d’un peu de cidre ou de bouillon, puis 40 minutes à couvert sur feu doux.</p>"]
+  ]},
+  { r:"volailles", nom:"Volailles entières", sous:"Chapons, poularde, dinde, chapon de pintade", qa:[
+    ["Que veut dire « PAC » ?", "<p>Prêt à cuire : la volaille est plumée, vidée et prête à enfourner.</p>"],
+    ["Et « effilé, roulé sous toile » (Bresse) ?", "<p>Effilé : seuls les intestins sont retirés, gésier, foie et cœur restent à enlever. La toile, tradition de Bresse, raffermit la chair : retirez-la avant cuisson.</p>"],
+    ["Comment cuire une volaille entière ?", "<p>Four à 160 °C, environ 50 minutes par kilo (près de 3 heures pour un chapon de 3,5 kg), avec un fond d’eau. Arrosez toutes les 20 à 30 minutes. C’est cuit quand le jus de la cuisse est clair. Repos 15 minutes avant de découper.</p>"],
+    ["Je veux la farcir : combien de farce ?", "<p>La chair à farcir de 1 kg suffit pour un chapon ou une dinde de 3 à 4 kg. Ajoutez environ 15 minutes à la cuisson.</p>"],
+    ["Pour combien de personnes ?", "<table class='tableau'><tr><td>Chapon ou dinde, 3 à 4 kg</td><td>8 à 10</td></tr><tr><td>Chapon de Bresse, 3,5 à 4,5 kg</td><td>8 à 12</td></tr><tr><td>Poularde de Bresse, 2 à 2,5 kg</td><td>6</td></tr><tr><td>Chapon de pintade, 1,4 à 1,6 kg</td><td>4 à 5</td></tr></table>"]
+  ]},
+  { r:"volailles", nom:"Gratin dauphinois, aligot", sous:"2 kg", qa:[
+    ["Pour combien de personnes ?", "<p>Chacun accompagne 8 à 10 personnes. À réchauffer selon l’étiquette ; l’aligot à feu doux en remuant.</p>"]
+  ]},
+  { r:"volailles", nom:"Viandes", sous:"Côte de bœuf, Tomahawk, filet, gigot, Wagyu", qa:[
+    ["Côte de bœuf, Tomahawk : quelle cuisson ?", "<p>Sortez-la 1 heure avant. Saisissez 3 à 4 minutes par face dans une poêle très chaude, puis 10 à 15 minutes au four à 200 °C pour une cuisson saignante. Repos 10 minutes avant de trancher.</p>"],
+    ["Et le rôti de filet, le gigot ?", "<p>Filet de 2 kg : saisi sur toutes les faces, puis environ 30 minutes à 210 °C (saignant, 50 °C à cœur). Gigot d’agneau de lait de 1 kg : environ 40 minutes à 180 °C pour une viande rosée. Repos 10 minutes.</p>"],
+    ["Comment cuisiner le Wagyu ?", "<p>Très persillé, il est riche : on en mange peu. Saisissez-le 1 à 2 minutes par face dans une poêle très chaude, sans matière grasse, puis tranchez finement et partagez.</p>"],
+    ["Pour combien de personnes ?", "<table class='tableau'><tr><td>Côte de bœuf ou Tomahawk, 1 kg</td><td>2 à 3</td></tr><tr><td>Rôti de filet de bœuf, 2 kg</td><td>8 à 10</td></tr><tr><td>Gigot d’agneau de lait, 1 kg</td><td>3 à 4</td></tr><tr><td>Wagyu, pièce de 400 g</td><td>3 à 4</td></tr></table>"]
+  ]},
+
+  { r:"surgeles", nom:"Plateaux apéritif et mignardises", sous:"Pain surprise, canapés, verrines, mignardises", qa:[
+    ["Comment les décongeler ?", "<p>Au réfrigérateur, dans leur emballage, en suivant le temps indiqué sur la boîte : prévoyez-le la veille ou le matin même. Ne les recongelez pas.</p>"],
+    ["Pour combien de personnes ?", "<table class='tableau'><tr><td>Pain surprise, 48 pièces</td><td>8 à 12</td></tr><tr><td>Plateau canapés, 32 pièces</td><td>6 à 8</td></tr><tr><td>Verrines, 18 pièces</td><td>6 à 9</td></tr><tr><td>Mignardises, 48 pièces</td><td>12 à 16</td></tr></table>"]
+  ]},
+  { r:"surgeles", nom:"Escargots belle grosseur", sous:"Boîte de 48", img:"escargots", qa:[
+    ["Comment les cuire ?", "<p>Ils sont déjà préparés au beurre persillé, en coquille. Sans les décongeler, ouverture vers le haut dans un plat, 10 à 12 minutes au four préchauffé à 200 °C, jusqu’à ce que le beurre grésille.</p>"],
+    ["Combien par personne ?", "<p>6 à 12 selon l’appétit : une boîte régale 4 à 8 personnes.</p>"]
+  ]},
+  { r:"surgeles", nom:"Saint-Jacques, gambas, langouste", sous:"Produits de la mer surgelés", qa:[
+    ["Saint-Jacques 20/30 : qu’est-ce que ça veut dire ?", "<p>20 à 30 noix au kilo, donc environ 25 noix dans le sachet. Comptez 4 à 6 noix par personne en plat. Décongelez une nuit au réfrigérateur, séchez-les, puis 1 minute par face dans une poêle très chaude avec un peu de beurre.</p>"],
+    ["Et les gambas 16/20 ?", "<p>16 à 20 gambas au kilo : le sachet de 800 g en contient environ 13 à 16, de quoi servir 4 personnes. Après décongélation au réfrigérateur, 2 minutes par face à la poêle ou à la plancha.</p>"],
+    ["Comment préparer la langouste ?", "<p>Une langouste de 600 à 800 g pour 2 personnes (environ 31,50 € pour 700 g). Décongelez-la 12 heures au réfrigérateur. Plongez-la 12 à 15 minutes dans un court-bouillon frémissant, ou fendez-la en deux et passez-la 10 minutes sous le gril avec du beurre.</p>"]
+  ]},
+  { r:"surgeles", nom:"Fromages", sous:"Tommette de brebis, crémeux de Bourgogne à la truffe", qa:[
+    ["Comment les servir ?", "<p>Sortez-les du réfrigérateur 1 heure avant pour qu’ils révèlent leurs arômes. Le crémeux de Bourgogne à la truffe (200 g) suffit pour 4 à 6 personnes sur un plateau.</p>"]
+  ]},
+
+  { r:"vins", nom:"Accords mets et vins", sous:"Quel vin avec quel plat ?", qa:[
+    ["Quel vin avec quel plat ?", "<table class='tableau'><tr><td><b>Huîtres, saumon</b></td><td style='color:inherit;font-weight:400'>Chardonnay, Champagne Blanc de blancs</td></tr><tr><td><b>Foie gras, figues</b></td><td style='color:inherit;font-weight:400'>Sauternes 2020, Gaillac blanc doux</td></tr><tr><td><b>Chapon, volailles</b></td><td style='color:inherit;font-weight:400'>Givry, Mercurey 1er cru</td></tr><tr><td><b>Bœuf, agneau</b></td><td style='color:inherit;font-weight:400'>Graves 2022, Châteauneuf-du-Pape</td></tr><tr><td><b>Desserts</b></td><td style='color:inherit;font-weight:400'>Les bulles de Laubarel</td></tr></table><p style='margin-top:8px'>Servez le champagne entre 8 et 10 °C.</p>"]
+  ]}
+];
+
+const chevron = '<svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
+const sansAccent = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+const sansBalises = s => s.replace(/<[^>]+>/g, " ");
+FICHES.forEach(f => { f.texte = sansAccent([f.nom, f.sous, ...f.qa.flat().map(sansBalises)].join(" ")); });
+
+let rayonActif = "tous";
+const liste = document.getElementById("liste");
+const champ = document.getElementById("q");
+const rayonsEl = document.getElementById("rayons");
+
+function boutonsRayons() {
+  const tous = [["tous", "Tout"], ...RAYONS];
+  rayonsEl.innerHTML = tous.map(([id, nom]) =>
+    `<button type="button" data-r="${id}" aria-pressed="${id === rayonActif}">${nom}</button>`).join("");
+  rayonsEl.querySelectorAll("button").forEach(b => b.addEventListener("click", () => {
+    rayonActif = b.dataset.r; boutonsRayons(); afficher();
+  }));
+}
+
+function fiche(f, ouvert) {
+  const vignette = f.img ? `<img class="vignette" src="img/${f.img}.jpg" alt="" loading="lazy">` : "";
+  const photo = f.img ? `<img class="photo" src="img/${f.img}.jpg" alt="${f.nom}" loading="lazy"${f.fond ? ' style="object-fit:contain;background:#fff"' : ""}>` : "";
+  const qa = f.qa.map(([q, a]) => `<div class="qa"><h3>${q}</h3>${a}</div>`).join("");
+  return `<details class="produit"${ouvert ? " open" : ""}><summary>${vignette}<span class="titre">${f.nom}<small>${f.sous}</small></span>${chevron}</summary><div class="contenu">${photo}${qa}</div></details>`;
+}
+
+function afficher() {
+  const mots = sansAccent(champ.value.trim()).split(/\s+/).filter(Boolean);
+  const trouvees = FICHES.filter(f => (rayonActif === "tous" || f.r === rayonActif) && mots.every(m => f.texte.includes(m)));
+  if (!trouvees.length) {
+    liste.innerHTML = `<p class="vide">Pas de réponse pour « ${champ.value.replace(/[<>&"]/g, "")} ».<br>Posez-nous la question sur <a href="https://wa.me/33682404553" target="_blank" rel="noopener">WhatsApp au 06 82 40 45 53</a>.</p>`;
+    return;
+  }
+  const ouvrir = mots.length > 0 && trouvees.length <= 3;
+  let html = "";
+  RAYONS.forEach(([id, nom]) => {
+    const groupe = trouvees.filter(f => f.r === id);
+    if (groupe.length) html += `<h2 class="rayon">${nom}</h2>` + groupe.map(f => fiche(f, ouvrir)).join("");
+  });
+  liste.innerHTML = html;
+}
+
+champ.addEventListener("input", afficher);
+boutonsRayons();
+afficher();
+</script>
+</body>
+</html>
